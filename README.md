@@ -4,6 +4,8 @@
 
 A modern, responsive personal portfolio showcasing my academic projects, technical skills, creative work and professional experience. The website combines an Obsidian & Champagne colour palette with glassmorphism, interactive 3D effects and a clean, accessible layout.
 
+Live Demo-https://nethmikarathnayaka.github.io/My-Portfolio/
+
 ## Website & Profiles
 
 - [Portfolio Website](https://nethmikarathnayaka.github.io/My-Portfolio/)
